@@ -1,0 +1,11 @@
+
+{
+  "name": "Keniya Family Finance Manager",
+  "short_name": "Keniya Finance",
+  "description": "Family Income and Expense Manager",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f8",
+  "theme_color": "#101b35",
+  "orientation": "portrait"
+}
