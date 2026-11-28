@@ -1,0 +1,90 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5f8;
+  color: #101b35;
+  min-height: 100vh;
+}
+
+header {
+  background: #101b35;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  border-bottom: 4px solid #d4af37;
+}
+
+header h1 {
+  color: #d4af37;
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+header p {
+  font-size: 15px;
+}
+
+main {
+  width: 90%;
+  max-width: 480px;
+  margin: 25px auto;
+}
+
+.welcome,
+.login {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.welcome h2,
+.login h2 {
+  color: #101b35;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  line-height: 1.6;
+}
+
+.login input {
+  width: 100%;
+  padding: 13px;
+  margin: 9px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.login button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: #101b35;
+  color: #d4af37;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.login p {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+  font-size: 13px;
+}
